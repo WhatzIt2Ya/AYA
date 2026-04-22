@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "749333367998",
+    "project_id": "aya-appp",
+    "storage_bucket": "aya-appp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:749333367998:android:f751c9c7fa6ae48735e2ef",
+        "android_client_info": {
+          "package_name": "com.example.aya_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAG2QgWua0kJhy6xZDJ6ahzAFquT-G8cIk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
